@@ -1,9 +1,9 @@
 links:
-	ln -sf ~/repos/dotfiles/bashrc		~/.bashrc
-	ln -sf ~/repos/dotfiles/nvim		~/.config/
-	ln -sf ~/repos/dotfiles/foot		~/.config/
-	ln -sf ~/repos/dotfiles/btop 		~/.config/
-	ln -sf ~/repos/dotfiles/fastfetch	~/.config/
+	ln -sf ~/Projects/repos/dotfiles/bashrc		~/.bashrc
+	ln -sf ~/Projects/repos/dotfiles/nvim		~/.config/
+	ln -sf ~/Projects/repos/dotfiles/foot		~/.config/
+	ln -sf ~/Projects/repos/dotfiles/btop 		~/.config/
+	ln -sf ~/Projects/repos/dotfiles/fastfetch	~/.config/
 
 unlink:
 	rm -rf ~/.bashrc
